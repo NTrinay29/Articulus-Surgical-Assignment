@@ -1,0 +1,29 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Problem1_CircleRasterization", "Problem1_CircleRasterization\Problem1_CircleRasterization.vcxproj", "{4551BB80-34F0-40F6-89B7-ECF3FC827D91}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Problem2_BestFitCircle", "Problem2_BestFitCircle\Problem2_BestFitCircle.vcxproj", "{7A1C2E90-5B3D-4C8A-9E21-6D0F4B2A8C13}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Extra_Credit", "Extra_Credit\Extra_Credit.vcxproj", "{B2E4D6F8-1A3C-4E5B-8D7F-9C0A1B2C3D4E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Debug|Win32.ActiveCfg = Debug|Win32
+		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Debug|Win32.Build.0 = Debug|Win32
+		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Release|Win32.ActiveCfg = Release|Win32
+		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Release|Win32.Build.0 = Release|Win32
+		{7A1C2E90-5B3D-4C8A-9E21-6D0F4B2A8C13}.Debug|Win32.ActiveCfg = Debug|Win32
+		{7A1C2E90-5B3D-4C8A-9E21-6D0F4B2A8C13}.Debug|Win32.Build.0 = Debug|Win32
+		{7A1C2E90-5B3D-4C8A-9E21-6D0F4B2A8C13}.Release|Win32.ActiveCfg = Release|Win32
+		{7A1C2E90-5B3D-4C8A-9E21-6D0F4B2A8C13}.Release|Win32.Build.0 = Release|Win32
+		{B2E4D6F8-1A3C-4E5B-8D7F-9C0A1B2C3D4E}.Debug|Win32.ActiveCfg = Debug|Win32
+		{B2E4D6F8-1A3C-4E5B-8D7F-9C0A1B2C3D4E}.Debug|Win32.Build.0 = Debug|Win32
+		{B2E4D6F8-1A3C-4E5B-8D7F-9C0A1B2C3D4E}.Release|Win32.ActiveCfg = Release|Win32
+		{B2E4D6F8-1A3C-4E5B-8D7F-9C0A1B2C3D4E}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+EndGlobal
